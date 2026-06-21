@@ -1,16 +1,16 @@
-## Hi there 👋
+## 👋 Hi, I'm Paul!
 
-<!--
-**paulperet/paulperet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍🎓 I am currently finishing my dual degree: MSc AI at Heriot-Watt University / MEng at ESME Sudria \
+💡 I am passionate about physical AI!
 
-Here are some ideas to get you started:
+## Online presence
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/paul-peret)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logoColor=black)](https://huggingface.co/paulprt)
+
+## Technology
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,pytorch,ros,git,docker,linux,bash,neovim," />
+</a>
+
